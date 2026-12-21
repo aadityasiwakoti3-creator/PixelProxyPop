@@ -1,0 +1,10 @@
+{
+  "name": "pixelproxypop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly web search portal with an embedded browsing panel",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
