@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101321">
+  <title>PixelProxyPop — Search & Browse</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="PixelProxyPop home">
+      <span class="brand-mark">P</span><span>PixelProxyPop</span>
+    </a>
+    <button id="themeButton" class="icon-button" aria-label="Toggle dark mode" title="Toggle theme">☼</button>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">YOUR WEB, YOUR WAY</div>
+      <h1>Where do you want to go?</h1>
+      <p>Search the web or open a site in the browsing panel.</p>
+      <form id="searchForm" class="searchbar">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search the web with DuckDuckGo…" autocomplete="off" required>
+        <button type="submit">Search</button>
+      </form>
+      <div class="search-note">Search results open in a new tab on DuckDuckGo. SafeSearch preferences are controlled by the search provider.</div>
+    </section>
+
+    <section class="browser-card" aria-label="Embedded browsing panel">
+      <div class="browser-head">
+        <div class="browser-dots"><i></i><i></i><i></i></div>
+        <form id="urlForm" class="urlbar">
+          <span>⌁</span>
+          <input id="urlInput" type="text" placeholder="Enter a website address (example.com)">
+          <button type="submit">Go</button>
+        </form>
+        <div class="nav-buttons">
+          <button id="backButton" title="Back" aria-label="Back">←</button>
+          <button id="forwardButton" title="Forward" aria-label="Forward">→</button>
+          <button id="reloadButton" title="Reload" aria-label="Reload">↻</button>
+          <button id="homeButton" title="Home" aria-label="Home">⌂</button>
+        </div>
+      </div>
+      <div class="frame-wrap">
+        <div id="welcome" class="welcome">
+          <div class="welcome-icon">✦</div>
+          <h2>Your browsing space</h2>
+          <p>Enter a website above to try opening it here. Some websites block being displayed inside another website; that's a browser security rule, not a problem with your device.</p>
+          <button id="tryButton" class="secondary-button">Try example.com</button>
+        </div>
+        <iframe id="siteFrame" title="Website preview" hidden referrerpolicy="strict-origin-when-cross-origin"
+          sandbox="allow-forms allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+      </div>
+      <div class="frame-footer"><span class="status-dot"></span><span id="statusText">Ready</span><span class="footer-tip">For sites that permit embedding</span></div>
+    </section>
+
+    <section class="info-grid">
+      <article><div class="info-icon">⌕</div><h3>Web search</h3><p>Use DuckDuckGo search without needing a separate search app.</p></article>
+      <article><div class="info-icon">▣</div><h3>Built-in preview</h3><p>Open compatible websites in the panel without leaving this page.</p></article>
+      <article><div class="info-icon">◐</div><h3>Made for mobile</h3><p>A responsive layout that works on phones, tablets, and computers.</p></article>
+    </section>
+    <p class="disclaimer">PixelProxyPop is an independent project and is not affiliated with DuckDuckGo. This starter uses a normal embedded browser frame, not a full web proxy. Many major sites block frames; a true proxy needs additional infrastructure, security controls, and hosting.</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
