@@ -13,7 +13,7 @@ searchForm.addEventListener("submit", (event) => {
   const query = searchInput.value.trim();
   if (!query) return;
   // Search is performed by DuckDuckGo in a separate tab.
-  document.querySelector("iframe").src = "https://duckduckgo.com/?q=" + encodeURIComponent(query);
+  frame.src = "https://duckduckgo.com/?q=" + encodeURIComponent(query);
 });
 
 function normalizeAddress(value) {
